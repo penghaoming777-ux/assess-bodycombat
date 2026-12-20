@@ -1,0 +1,13 @@
+interface:
+  display_name: BODYCOMBAT 视频技术评估
+  short_description: 精细复核动作与音乐落点，支持个人报告、多人横评、关键图册及评分底表
+  default_prompt: 用 $assess-bodycombat 按默认精细版评估指定人物和片段，给出技术报告、关键画面图册、评分底表及执行摘要。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
